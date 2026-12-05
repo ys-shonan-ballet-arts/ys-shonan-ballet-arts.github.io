@@ -1,1 +1,5 @@
-# ys-shonan-ballet-arts.github.io
+# Y’s湘南バレエアーツ サイト制作初稿
+
+index.html をブラウザで開くと確認できます。下層10ページと共通CSS・既存ロゴ・バナーを収録。
+
+公開前：デザイン、使用画像、掲載内容、料金、住所、連絡先を確認してください。全ページの noindex,follow は検索登録前に削除し、sitemap.xml は公開確定したページだけに調整します。GitHub Pagesの利用条件も確認してください。

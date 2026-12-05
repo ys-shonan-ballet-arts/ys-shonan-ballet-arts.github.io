@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://ys-shonan-ballet-arts.github.io/sitemap.xml
